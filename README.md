@@ -35,5 +35,3 @@ The project also considers Fluorine-18, which has a half-life of approximately 1
 - Monte Carlo Simulation
 - Probability and Statistical Modelling
 
-## Acknowledgements
-Undertaken at the **Variable Energy Cyclotron Centre (VECC)** under the guidance of **Dr. Swagata Mallik**.
