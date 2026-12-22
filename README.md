@@ -10,19 +10,23 @@ A computational project undertaken at the **Variable Energy Cyclotron Centre (VE
 - Explore the application of radioactive decay modelling to Fluorine-18 (F-18), used in PET imaging.
 
 ## Methodology
-The simulation begins with an initial population of 1,000 nuclei and models their decay over successive time intervals using:
+The probability of decay during a small time interval is approximated by:
 
-\[
-p=\lambda\Delta t
-\]
+$$
+p = \lambda \Delta t
+$$
 
-where \(\lambda\) is the decay constant and \(\Delta t\) is the time interval.
+The theoretical radioactive decay law is:
 
-The theoretical decay follows:
+$$
+N(t) = N_0 e^{-\lambda t}
+$$
 
-\[
-N(t)=N_0e^{-\lambda t}
-\]
+The decay constant is related to the half-life by:
+
+$$
+\lambda = \frac{\ln 2}{T_{1/2}}
+$$
 
 The project also considers Fluorine-18, which has a half-life of approximately 109.8 minutes.
 
